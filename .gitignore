@@ -1,0 +1,39 @@
+.idea/
+.env
+.venv/
+venv/
+env/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+*.pyz
+*.pywz
+*.pyzw
+*.pyzwz
+*.pyzwzw
+*.pyzwzwz
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+
+# Backend
+backend/.deps_installed
+backend/refinery_sense.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+#projectfiles
+commands.txt
